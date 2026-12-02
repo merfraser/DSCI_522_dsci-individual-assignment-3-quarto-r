@@ -4,6 +4,7 @@ This is the template repository
 for the individual assignment on Quarto reproducible reports
 in DSCI 522 (Data Science Workflows).
 The instructions are on the DSCI 522 course website.
+The report is linked here: https://merfraser.github.io/DSCI_522_dsci-individual-assignment-3-quarto-r/
 
 ### Dependencies
 
